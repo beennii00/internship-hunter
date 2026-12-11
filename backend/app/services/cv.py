@@ -1,4 +1,4 @@
-"""CV ingestion: text extraction + Claude structured parse + grounding check.
+"""CV ingestion: text extraction + LLM structured parse + grounding check.
 
 The parse is a *proposal*. Each item is checked against the CV text; the user reviews it and
 imports it, which writes profile rows with verified=True, source='cv'.

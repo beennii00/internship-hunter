@@ -63,7 +63,7 @@ def text(doc_id: int, db: Session = Depends(get_db)):
 
 @router.post("/{doc_id}/parse-cv")
 def parse_cv(doc_id: int, db: Session = Depends(get_db)):
-    """Claude parse of a CV -> proposal for review + grounding warnings. Writes nothing to the profile."""
+    """LLM parse of a CV -> proposal for review + grounding warnings. Writes nothing to the profile."""
     doc = db.get(Document, doc_id) or _404()
     if not doc.extracted_text:
         raise HTTPException(400, "no extractable text in this document")
