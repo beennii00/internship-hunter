@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0c0e11;
+  --panel: #13161b;
+  --line: #23272f;
+  --text: #d9dce2;
+  --muted: #8a919c;
+  --accent: #e3b04b;
+  --ok: #5fbf8a;
+  --bad: #e06c6c;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-ok: var(--ok);
+  --color-bad: var(--bad);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-size: 13px;
+}
+input, textarea, select {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 4px 8px;
+  color: var(--text);
+  width: 100%;
+}
+input[type="checkbox"] { width: auto; }
+input:focus, textarea:focus, select:focus { outline: 1px solid var(--accent); }
